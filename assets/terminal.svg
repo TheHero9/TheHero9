@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 590" width="860" height="590" role="img" aria-labelledby="t d">
   <title id="t">demetrios@sofia</title>
-  <desc id="d">whoami: Demetrios Vlassis, full-stack developer in Sofia. I code the whole product, from the first idea to a live URL. Contributions by year: 2022 450, 2023 193, 2024 49, 2025 345, 2026 so far 892. 1,017 in the last 12 months, best day 135. Longest streak 12 days, 158 active days in the last 12 months. Monthly: Dec 96, Jan 57, Feb 67, Mar 78, Apr 104, May 71, Jun 57, Jul 119, Aug 98, Sep 5, Oct 203, Nov 33.</desc>
+  <desc id="d">whoami: Demetrios Vlassis, full-stack developer in Sofia. I code the whole product, from the first idea to a live URL. Contributions by year: 2022 450, 2023 193, 2024 49, 2025 345, 2026 so far 919. 1,027 in the last 12 months, best day 135. Longest streak 12 days, 160 active days in the last 12 months. Monthly: Jan 57, Feb 67, Mar 78, Apr 104, May 71, Jun 57, Jul 119, Aug 98, Sep 5, Oct 203, Nov 60, Dec 0.</desc>
   <style>
     text { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; font-size: 15px; fill: #e6edf3; }
     .muted { fill: #8b949e; }
@@ -56,62 +56,62 @@
     <text x="24" y="278" class="muted">2025</text>
     <text x="24" y="304" class="muted">2026</text>
   </g>
-  <rect class="bar" style="animation-delay:3.3s" x="84" y="189" width="242.2" height="14" rx="3" fill="#26a641"/>
-  <rect class="bar" style="animation-delay:3.5s" x="84" y="215" width="103.9" height="14" rx="3" fill="#006d32"/>
-  <rect class="bar" style="animation-delay:3.6s" x="84" y="241" width="26.4" height="14" rx="3" fill="#0e4429"/>
-  <rect class="bar" style="animation-delay:3.8s" x="84" y="267" width="185.7" height="14" rx="3" fill="#26a641"/>
+  <rect class="bar" style="animation-delay:3.3s" x="84" y="189" width="235" height="14" rx="3" fill="#26a641"/>
+  <rect class="bar" style="animation-delay:3.5s" x="84" y="215" width="100.8" height="14" rx="3" fill="#006d32"/>
+  <rect class="bar" style="animation-delay:3.6s" x="84" y="241" width="25.6" height="14" rx="3" fill="#0e4429"/>
+  <rect class="bar" style="animation-delay:3.8s" x="84" y="267" width="180.2" height="14" rx="3" fill="#26a641"/>
   <rect class="bar" style="animation-delay:3.9s" x="84" y="293" width="480" height="14" rx="3" fill="#39d353"/>
-  <text x="338.2" y="200" class="f" style="animation-delay:3.9s">450</text>
-  <text x="199.9" y="226" class="f" style="animation-delay:4.1s">193</text>
-  <text x="122.4" y="252" class="f" style="animation-delay:4.2s">49</text>
-  <text x="281.7" y="278" class="f" style="animation-delay:4.4s">345</text>
-  <text x="576" y="304" class="f" style="animation-delay:4.6s"><tspan class="bright">892</tspan><tspan class="muted"> so far</tspan></text>
+  <text x="331" y="200" class="f" style="animation-delay:3.9s">450</text>
+  <text x="196.8" y="226" class="f" style="animation-delay:4.1s">193</text>
+  <text x="121.6" y="252" class="f" style="animation-delay:4.2s">49</text>
+  <text x="276.2" y="278" class="f" style="animation-delay:4.4s">345</text>
+  <text x="576" y="304" class="f" style="animation-delay:4.6s"><tspan class="bright">919</tspan><tspan class="muted"> so far</tspan></text>
 
-  <text x="24" y="344" class="f" style="animation-delay:5.1s"><tspan class="bright">1,017</tspan> in the last 12 months <tspan class="muted">·</tspan> best day: <tspan class="bright">135</tspan></text>
-  <text x="24" y="370" class="f" style="animation-delay:5.4s">longest streak: <tspan class="bright">12 days</tspan> <tspan class="muted">·</tspan> <tspan class="bright">158</tspan> active days</text>
+  <text x="24" y="344" class="f" style="animation-delay:5.1s"><tspan class="bright">1,027</tspan> in the last 12 months <tspan class="muted">·</tspan> best day: <tspan class="bright">135</tspan></text>
+  <text x="24" y="370" class="f" style="animation-delay:5.4s">longest streak: <tspan class="bright">12 days</tspan> <tspan class="muted">·</tspan> <tspan class="bright">160</tspan> active days</text>
 
   <!-- $ contributions monthly -->
   <text x="24" y="412" class="green f" style="animation-delay:6s">$</text>
   <text x="42" y="412" textLength="207" lengthAdjust="spacing">contributions --monthly</text>
   <rect class="cov2" style="animation-delay:6.1s" x="42" y="396" width="207" height="22" fill="#0d1117"/>
   <g class="f" style="animation-delay:7.2s">
-    <text x="42" y="524" text-anchor="middle" class="muted small">Dec</text>
-    <text x="90" y="524" text-anchor="middle" class="muted small">Jan</text>
-    <text x="138" y="524" text-anchor="middle" class="muted small">Feb</text>
-    <text x="186" y="524" text-anchor="middle" class="muted small">Mar</text>
-    <text x="234" y="524" text-anchor="middle" class="muted small">Apr</text>
-    <text x="282" y="524" text-anchor="middle" class="muted small">May</text>
-    <text x="330" y="524" text-anchor="middle" class="muted small">Jun</text>
-    <text x="378" y="524" text-anchor="middle" class="muted small">Jul</text>
-    <text x="426" y="524" text-anchor="middle" class="muted small">Aug</text>
-    <text x="474" y="524" text-anchor="middle" class="muted small">Sep</text>
-    <text x="522" y="524" text-anchor="middle" class="muted small">Oct</text>
-    <text x="570" y="524" text-anchor="middle" class="muted small">Nov</text>
+    <text x="42" y="524" text-anchor="middle" class="muted small">Jan</text>
+    <text x="90" y="524" text-anchor="middle" class="muted small">Feb</text>
+    <text x="138" y="524" text-anchor="middle" class="muted small">Mar</text>
+    <text x="186" y="524" text-anchor="middle" class="muted small">Apr</text>
+    <text x="234" y="524" text-anchor="middle" class="muted small">May</text>
+    <text x="282" y="524" text-anchor="middle" class="muted small">Jun</text>
+    <text x="330" y="524" text-anchor="middle" class="muted small">Jul</text>
+    <text x="378" y="524" text-anchor="middle" class="muted small">Aug</text>
+    <text x="426" y="524" text-anchor="middle" class="muted small">Sep</text>
+    <text x="474" y="524" text-anchor="middle" class="muted small">Oct</text>
+    <text x="522" y="524" text-anchor="middle" class="muted small">Nov</text>
+    <text x="570" y="524" text-anchor="middle" class="muted small">Dec</text>
   </g>
-  <rect class="vbar" style="animation-delay:7.4s" x="24" y="477.5" width="36" height="26.5" rx="3" fill="#26a641"/>
-  <rect class="vbar" style="animation-delay:7.4s" x="72" y="488.3" width="36" height="15.7" rx="3" fill="#006d32"/>
-  <rect class="vbar" style="animation-delay:7.5s" x="120" y="485.5" width="36" height="18.5" rx="3" fill="#006d32"/>
-  <rect class="vbar" style="animation-delay:7.6s" x="168" y="482.5" width="36" height="21.5" rx="3" fill="#26a641"/>
-  <rect class="vbar" style="animation-delay:7.6s" x="216" y="475.3" width="36" height="28.7" rx="3" fill="#26a641"/>
-  <rect class="vbar" style="animation-delay:7.7s" x="264" y="484.4" width="36" height="19.6" rx="3" fill="#006d32"/>
-  <rect class="vbar" style="animation-delay:7.8s" x="312" y="488.3" width="36" height="15.7" rx="3" fill="#006d32"/>
-  <rect class="vbar" style="animation-delay:7.8s" x="360" y="471.2" width="36" height="32.8" rx="3" fill="#26a641"/>
-  <rect class="vbar" style="animation-delay:7.9s" x="408" y="477" width="36" height="27" rx="3" fill="#26a641"/>
-  <rect class="vbar" style="animation-delay:8s" x="456" y="502" width="36" height="2" rx="3" fill="#0e4429"/>
-  <rect class="vbar" style="animation-delay:8.1s" x="504" y="448" width="36" height="56" rx="3" fill="#39d353"/>
-  <rect class="vbar" style="animation-delay:8.1s" x="552" y="494.9" width="36" height="9.1" rx="3" fill="#006d32"/>
-  <text x="42" y="471.5" text-anchor="middle" class="f small" style="animation-delay:7.8s">96</text>
-  <text x="90" y="482.3" text-anchor="middle" class="f small" style="animation-delay:7.8s">57</text>
-  <text x="138" y="479.5" text-anchor="middle" class="f small" style="animation-delay:7.9s">67</text>
-  <text x="186" y="476.5" text-anchor="middle" class="f small" style="animation-delay:8s">78</text>
-  <text x="234" y="469.3" text-anchor="middle" class="f small" style="animation-delay:8s">104</text>
-  <text x="282" y="478.4" text-anchor="middle" class="f small" style="animation-delay:8.1s">71</text>
-  <text x="330" y="482.3" text-anchor="middle" class="f small" style="animation-delay:8.2s">57</text>
-  <text x="378" y="465.2" text-anchor="middle" class="f small" style="animation-delay:8.2s">119</text>
-  <text x="426" y="471" text-anchor="middle" class="f small" style="animation-delay:8.3s">98</text>
-  <text x="474" y="496" text-anchor="middle" class="f small" style="animation-delay:8.4s">5</text>
-  <text x="522" y="442" text-anchor="middle" class="f small" style="animation-delay:8.5s">203</text>
-  <text x="570" y="488.9" text-anchor="middle" class="f small" style="animation-delay:8.5s">33</text>
+  <rect class="vbar" style="animation-delay:7.4s" x="24" y="488.3" width="36" height="15.7" rx="3" fill="#006d32"/>
+  <rect class="vbar" style="animation-delay:7.4s" x="72" y="485.5" width="36" height="18.5" rx="3" fill="#006d32"/>
+  <rect class="vbar" style="animation-delay:7.5s" x="120" y="482.5" width="36" height="21.5" rx="3" fill="#26a641"/>
+  <rect class="vbar" style="animation-delay:7.6s" x="168" y="475.3" width="36" height="28.7" rx="3" fill="#26a641"/>
+  <rect class="vbar" style="animation-delay:7.6s" x="216" y="484.4" width="36" height="19.6" rx="3" fill="#006d32"/>
+  <rect class="vbar" style="animation-delay:7.7s" x="264" y="488.3" width="36" height="15.7" rx="3" fill="#006d32"/>
+  <rect class="vbar" style="animation-delay:7.8s" x="312" y="471.2" width="36" height="32.8" rx="3" fill="#26a641"/>
+  <rect class="vbar" style="animation-delay:7.8s" x="360" y="477" width="36" height="27" rx="3" fill="#26a641"/>
+  <rect class="vbar" style="animation-delay:7.9s" x="408" y="502" width="36" height="2" rx="3" fill="#0e4429"/>
+  <rect class="vbar" style="animation-delay:8s" x="456" y="448" width="36" height="56" rx="3" fill="#39d353"/>
+  <rect class="vbar" style="animation-delay:8.1s" x="504" y="487.4" width="36" height="16.6" rx="3" fill="#006d32"/>
+  <rect class="vbar" style="animation-delay:8.1s" x="552" y="504" width="36" height="0" rx="3" fill="#0e4429"/>
+  <text x="42" y="482.3" text-anchor="middle" class="f small" style="animation-delay:7.8s">57</text>
+  <text x="90" y="479.5" text-anchor="middle" class="f small" style="animation-delay:7.8s">67</text>
+  <text x="138" y="476.5" text-anchor="middle" class="f small" style="animation-delay:7.9s">78</text>
+  <text x="186" y="469.3" text-anchor="middle" class="f small" style="animation-delay:8s">104</text>
+  <text x="234" y="478.4" text-anchor="middle" class="f small" style="animation-delay:8s">71</text>
+  <text x="282" y="482.3" text-anchor="middle" class="f small" style="animation-delay:8.1s">57</text>
+  <text x="330" y="465.2" text-anchor="middle" class="f small" style="animation-delay:8.2s">119</text>
+  <text x="378" y="471" text-anchor="middle" class="f small" style="animation-delay:8.2s">98</text>
+  <text x="426" y="496" text-anchor="middle" class="f small" style="animation-delay:8.3s">5</text>
+  <text x="474" y="442" text-anchor="middle" class="f small" style="animation-delay:8.4s">203</text>
+  <text x="522" y="481.4" text-anchor="middle" class="f small" style="animation-delay:8.5s">60</text>
+  <text x="570" y="498" text-anchor="middle" class="f small" style="animation-delay:8.5s">0</text>
 
   <!-- prompt + cursor -->
   <g class="f" style="animation-delay:9.1s">
